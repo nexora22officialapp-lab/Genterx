@@ -1,0 +1,17 @@
+{
+  "name": "Genterx",
+  "short_name": "Genterx",
+  "description": "Genterx - PUC Science Hub",
+  "start_url": "/Genterx/",
+  "scope": "/Genterx/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
